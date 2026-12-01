@@ -147,6 +147,33 @@ section.section-intro {
 	color: var(--accent);
 }
 
+/* SECTION GRID IMAGES REALISATIONS */
+.section-realisations {
+	margin-top: 5%;
+	padding: 0 5%;
+
+	p,
+	h2 {
+		margin: 2% 0;
+	}
+
+	p {
+		margin-top: 5%;
+	}
+
+	.grid-realisations {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		gap: 3.5%;
+
+		img {
+			border-radius: 10px;
+			width: 100%;
+			height: 40vh;
+		}
+	}
+}
+
 /* SECTION RESERVATION AVEC FORM */
 section.section-reservation {
 	background-image: url("../imgs/makereservation_dark.jpg");
