@@ -60,6 +60,16 @@ header{
     }
 }
 
+/* SECTION INTRO */
+section.section-intro{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--bg-header);
+    color: var(--primary);
+    padding: 2% 5%;
+
+}
+
 
 /* POUR LES BTNS DE RESERVATION */
 .reservation{
