@@ -7,6 +7,146 @@
 	<title>Bon Appétit | Michel Bouillon</title>
 	<link rel="stylesheet" href="./assets/css/style.css">
 </head>
+
 <body>
-    
+	<header>
+		<h1>Bon Appétit</h1>
+		<nav>
+			<ul>
+				<li>Accueil</li>
+				<li>Carte</li>
+				<li>Galerie</li>
+				<li>Avis</li>
+				<li>Contact</li>
+			</ul>
+		</nav>
+		<p class="reservation">Réserver</p>
+	</header>
+	<section class="hero-section">
+		<p class="accent">RESTAURANT - CUISINE DU CHEF</p>
+		<h2>Une table généreuse, signée Michel Bouillon</h2>
+		<p>Des produits de saison, un savoir-faire maison et une ambiance chaleureuse, Réservez en ligne, sans décrocher
+			le téléphone</p>
+		<p class="reservation">Réserver</p>
+	</section>
+	<section class="section-intro">
+		<img src="./assets/imgs/chef_dark.jpg" alt="Chef Michel Bouillon">
+		<div>
+			<p class="accent">LE CHEF</p>
+			<h2>La passion du geste juste</h2>
+			<p class="txtintro">Chef et gérant du restaurant, Michel Bouillon cuisine avec exigence et générosité.
+				Chaque assiete raconte le produit, la saison et le plair de partager</p>
+		</div>
+	</section>
+
+	<section class="section-carte">
+		<p class="accent">LA CARTE</p>
+		<h2>Nos plats signature</h2>
+		<div class="grid-carte">
+			<div class="carte-item">
+				<img src="./assets/imgs/food_1_dark.jpg" alt="Plat 1">
+				<h3>Pièce de boeuf, légumes glacés</h3>
+				<p>Boeuf maturé, carottes fanes et jus corsé.</p>
+			</div>
+			<div class="carte-item">
+				<img src="./assets/imgs/food_4_dark.jpg" alt="Plat 1">
+				<h3>Le Burger du Chef</h3>
+				<p>Pain brioché, boeuf haché maison, oignons rosés.</p>
+			</div>
+			<div class="carte-item">
+				<img src="./assets/imgs/food_5_dark.jpg" alt="Plat 1">
+				<h3>Crevettes, émulsion safranée</h3>
+				<p>Crevettes snackées, fenouil et herbes fraîches.</p>
+			</div>
+			<div class="carte-item">
+				<img src="./assets/imgs/food_7_dark.jpg" alt="Plat 1">
+				<h3>Magret au romarin</h3>
+				<p>Magret rosé, œuf mollet et romarin grillé.</p>
+			</div>
+			<div class="carte-item">
+				<img src="./assets/imgs/food_10_dark.jpg" alt="Plat 1">
+				<h3>Thon mi-cuit, sauce piquante</h3>
+				<p>Thon snacké, pousses croquantes et agrumes</p>
+			</div>
+			<div class="carte-item">
+				<img src="./assets/imgs/food_11_dark.jpg" alt="Plat 1">
+				<h3>Tagliatelles aux herbes</h3>
+				<p>Pâtes fraîches, ail, citron et herbes du jardin.</p>
+			</div>
+		</div>
+	</section>
+	<section class="section-realisations">
+        <p class="accent">GALERIE</p>
+        <h2>Les plus belles réalisations du chef</h2>
+        <div class="grid-realisations">
+            <div>
+                <img src="./assets/imgs/food_2_dark.jpg" alt="Réalisation 1">
+            </div>
+            <div>
+                <img src="./assets/imgs/food_8_dark.jpg" alt="Réalisation 2">
+            </div>
+            <div>
+                <img src="./assets/imgs/food_9_dark.jpg" alt="Réalisation 3">
+            </div>
+            <div>
+                <img src="./assets/imgs/food_12_dark.jpg" alt="Réalisation 4">
+            </div>
+            <div>
+                <img src="./assets/imgs/venue_1_dark.jpg" alt="Réalisation 5">
+            </div>
+            <div>
+                <img src="./assets/imgs/venue_2_dark.jpg" alt="Réalisation 6">
+            </div>
+        </div>
+    </section>
+    <section class="section-reviews">
+        <p class="txt-top"><span class="accent">TEMOIGNAGE</span><br><span class="txt-liked">Ils ont aimé</span></p>
+        <div class="review-cards">
+            <div class="review-card">
+                <img class="review-card-img" src="./ressources/testimonial_1_dark.jpg" alt="">
+                <span>"Une cuisine généreuse et précise. L'accueil est chaleureux, on a hâte de revenir."</span>
+                <span>Camille L.</span>
+                <span>18 Novembre 2026</span>
+            </div>
+            <div class="review-card">
+                <img class="review-card-img" src="./ressources/testimonial_2_dark.jpg" alt="">
+                <span>"Des assiettes magnifiques et des saveurs franches. Le chef a un vrai talent."</span>
+                <span>Léa M.</span>
+                <span>9 Novembre 2026</span>
+            </div>
+            <div class="review-card">
+                <img class="review-card-img" src="./ressources/testimonial_3_dark.jpg" alt="">
+                <span>"Ambiance soignée, service attentionne. Notre meilleure table de l'automne."</span>
+                <span>Sophia R.</span>
+                <span>2 Novembre 2026</span>
+            </div>
+        </div>
+    </section>
+	<section class="section-reservation">
+		<h2 class="accent">RESERVATION</h2>
+		<h3>Réservez votre table</h3>
+		<p>Choissisez votre créneau, nous confirmons votre venue.</p>
+		<form id="reservation-form" method="post">
+			<fieldset>
+				<legend>Réservation</legend>
+
+				<label for="name">Nom :</label>
+				<input type="text" id="name" name="name" required>
+
+				<label for="guests">Nombre de personnes :</label>
+				<input type="number" id="guests" name="guests" min="1" max="20" required>
+
+				<div class="form-date-time">
+					<div>
+						<label for="date">Date :</label>
+						<input type="date" id="date" name="date" required>
+					</div>
+					<div>
+						<label for="time">Heure :</label>
+						<input type="time" id="time" name="time" required>
+					</div>
+				</div>
+				<button class="reservation" type="submit">CONFIRMER LA RESERVATION</button>
+		</form>
+	</section>
 </body>
