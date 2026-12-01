@@ -67,6 +67,12 @@ section.section-intro{
     background-color: var(--bg-header);
     color: var(--primary);
     padding: 2% 5%;
+    img{
+        width: 75%;
+    }
+    p, h2{
+        margin: 5% 0%;
+    }
 
 }
 
