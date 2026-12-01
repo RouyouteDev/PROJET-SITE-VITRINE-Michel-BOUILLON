@@ -376,6 +376,14 @@ footer{
             margin-bottom: 125%;
         }
     }
+	
+	.review-cards {
+		display: flex;
+		flex-direction: column;
+		.review-card{
+			margin: 5% 0;
+		}
+	}
     footer{
         padding: 1% 2%;
         color: var(--primary);
