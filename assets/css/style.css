@@ -1,101 +1,148 @@
 /* VARIABLES A REUTILISER POUR TOUT LE SITE [POUR MAINTENANCE ++] */
 :root {
-    --primary: rgb(230, 234, 240);  
-    --color-btnreservation: rgb(0,0,0);
-    
-    --bg-header: rgb(15, 21, 28); 
-    --accent: rgb(217, 178, 119);
+	--primary: rgb(230, 234, 240);
+	--color-btnreservation: rgb(0, 0, 0);
+
+	--bg-header: rgb(15, 21, 28);
+	--accent: rgb(217, 178, 119);
 }
 
 /* RESET CSS */
-*{
-    margin: 0;
-    padding: 0;
+* {
+	margin: 0;
+	padding: 0;
 }
-body{
-    color: var(--primary);
-    background-color: var(--bg-header);
+
+body {
+	color: var(--primary);
+	background-color: var(--bg-header);
 }
+
 /* HEADER */
-header{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 2.5%;
-    background-color: var(--bg-header);
-    h1{
-        font-size: 1.25rem;
-    }
-    ul{
-        display: flex;
-        justify-content: space-between;
-        li{
-            padding: 15%;
-            list-style-type: none;
-        }
-    }
-    .reservation{
-        color: var(--color-btnreservation);
-        background-color: var(--accent);
-        padding: 1.25%;
-        font-weight: bold;
-    }
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 2.5%;
+	background-color: var(--bg-header);
+
+	h1 {
+		font-size: 1.25rem;
+	}
+
+	ul {
+		display: flex;
+		justify-content: space-between;
+
+		li {
+			padding: 15%;
+			list-style-type: none;
+		}
+	}
+
+	.reservation {
+		color: var(--color-btnreservation);
+		background-color: var(--accent);
+		padding: 1.25%;
+		font-weight: bold;
+	}
 }
 
 /* HERO SECTION */
-.hero-section{
-    color: var(--primary);
-    padding: 3% 5%;
-    background-image: url("../imgs/cover_dark.jpg"); /*A CORRIGER L AFFICHAGE DE L IMAGE DEGEULASSE - WYATT*/
-    background-size: 100% 100%;
-    h2{
-        padding: 2% 0;
-        font-size: 3rem;
-        width: 40%;
-    }
-    .reservation{
-        padding: 1% 3%;
-        margin: 2% 0;
-        width: 5%;
-    }
+.hero-section {
+	color: var(--primary);
+	padding: 3% 5%;
+	background-image: url("../imgs/cover_dark.jpg");
+	/*A CORRIGER L AFFICHAGE DE L IMAGE DEGEULASSE - WYATT*/
+	background-size: 100% 100%;
+
+	h2 {
+		padding: 2% 0;
+		font-size: 3rem;
+		width: 40%;
+	}
+
+	.reservation {
+		padding: 1% 3%;
+		margin: 2% 0;
+		width: 5%;
+	}
 }
 
 /* SECTION INTRO */
-section.section-intro{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    background-color: var(--bg-header);
-    color: var(--primary);
-    padding: 2% 5%;
-    img{
-        width: 75%;
-    }
-    p, h2{
-        margin: 5% 0%;
-    }
-    p.accent{
-        font-size: 1.5rem;
-        margin-top: 25%;
-    }
-    h2{
-        font-size: 3rem;
-    }
-    p.txtintro{
-        font-size: 1.2rem;
-        width: 70%;
-    }
+section.section-intro {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	background-color: var(--bg-header);
+	color: var(--primary);
+	padding: 2% 5%;
+
+	img {
+		width: 75%;
+	}
+
+	p,
+	h2 {
+		margin: 5% 0%;
+	}
+
+	p.accent {
+		font-size: 1.5rem;
+		margin-top: 25%;
+	}
+
+	h2 {
+		font-size: 3rem;
+	}
+
+	p.txtintro {
+		font-size: 1.2rem;
+		width: 70%;
+	}
 }
 
+/* SECTION CARD  */
+.section-carte {
+
+	p,
+	h2 {
+		margin: 2% 0;
+	}
+
+	h2 {
+		font-size: 3rem;
+	}
+
+	padding: 2.5% 10%;
+
+	.grid-carte {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		gap: 10%;
+
+		.carte-item {
+			img {
+				width: 100%;
+				height: 25vh;
+				border-radius: 10px;
+			}
+
+			* {
+				margin: 4% 0;
+			}
+		}
+	}
+}
 
 /* POUR LES BTNS DE RESERVATION */
-.reservation{
-    text-align: center;
-    color: var(--color-btnreservation);
-    background-color: var(--accent);
-    font-weight: bold;
+.reservation {
+	text-align: center;
+	color: var(--color-btnreservation);
+	background-color: var(--accent);
+	font-weight: bold;
 }
 
 /* ACCENT DE COULEUR */
-.accent{
-    color: var(--accent);
+.accent {
+	color: var(--accent);
 }
