@@ -146,3 +146,63 @@ section.section-intro {
 .accent {
 	color: var(--accent);
 }
+
+/* SECTION RESERVATION AVEC FORM */
+section.section-reservation {
+	background-image: url("../imgs/makereservation_dark.jpg");
+	color: var(--primary);
+	margin-top: 5%;
+	text-align: center;
+	padding: 5%;
+
+	h3 {
+		margin: 2.5%;
+		font-size: 3rem;
+	}
+
+	h2 {
+		margin: 2.5%;
+		font-size: 1rem;
+	}
+
+	form {
+		margin: 0 25%;
+		padding: 2%;
+		text-align: left;
+
+		fieldset {
+			background-color: black;
+			border-color: rgb(36, 34, 34);
+			border-style: solid;
+			padding: 2% 5% 0 5%;
+		}
+
+		.form-date-time {
+			margin-top: 3%;
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+
+			input {
+				width: 100%;
+			}
+
+			div {
+				display: grid;
+				grid-template-columns: 1fr;
+				grid-template-rows: 1fr 1fr;
+			}
+		}
+
+		input {
+			width: 100%;
+		}
+
+		button {
+			border-style: none;
+			margin: 5% 0;
+			padding: 1%;
+			width: 100%;
+		}
+	}
+}
