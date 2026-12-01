@@ -41,3 +41,35 @@ header{
         font-weight: bold;
     }
 }
+
+/* HERO SECTION */
+.hero-section{
+    color: var(--primary);
+    padding: 3% 5%;
+    background-image: url("../imgs/cover_dark.jpg"); /*A CORRIGER L AFFICHAGE DE L IMAGE DEGEULASSE - WYATT*/
+    background-size: 100% 100%;
+    h2{
+        padding: 2% 0;
+        font-size: 3rem;
+        width: 40%;
+    }
+    .reservation{
+        padding: 1% 3%;
+        margin: 2% 0;
+        width: 5%;
+    }
+}
+
+
+/* POUR LES BTNS DE RESERVATION */
+.reservation{
+    text-align: center;
+    color: var(--color-btnreservation);
+    background-color: var(--accent);
+    font-weight: bold;
+}
+
+/* ACCENT DE COULEUR */
+.accent{
+    color: var(--accent);
+}
