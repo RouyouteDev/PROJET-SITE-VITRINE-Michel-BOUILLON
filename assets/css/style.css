@@ -57,10 +57,12 @@ header {
 /* HERO SECTION */
 .hero-section {
 	color: var(--primary);
-	padding: 3% 5%;
-	background-image: url("../imgs/cover_dark.jpg");
+	padding: 10% 5%;
+	background-image: url("../imgs/hero.png");
 	/*A CORRIGER L AFFICHAGE DE L IMAGE DEGEULASSE - WYATT*/
 	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	/* object-fit: cover; */
 
 	h2 {
 		padding: 2% 0;
