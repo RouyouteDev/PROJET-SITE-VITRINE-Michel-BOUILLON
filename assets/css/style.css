@@ -149,6 +149,7 @@ section.section-intro {
 	color: var(--color-btnreservation);
 	background-color: var(--accent);
 	font-weight: bold;
+	border-radius:5px;
 }
 
 /* ACCENT DE COULEUR */
