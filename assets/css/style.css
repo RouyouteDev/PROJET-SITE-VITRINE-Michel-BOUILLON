@@ -301,9 +301,10 @@ footer{
         text-decoration: none;
     }
     .last-ul{
+		width: 100%;
+		text-align: center;
         li:first-child{
-            padding-top: 5%;
-            margin: 15% 0 5% 0;
+            padding-top: 3%;
         }
     }
 }
